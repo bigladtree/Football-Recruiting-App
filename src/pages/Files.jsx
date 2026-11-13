@@ -20,14 +20,17 @@ export default function Files() {
   }
 
   function addFolder() {
-    if (folderName === "") return;
-    setFolders([...folders, folderName]);
+    const name = folderName.trim();
+    //dont allow blank or duplicate folder names
+    if (name === "" || folders.includes(name)) return;
+    setFolders([...folders, name]);
     setFolderName("");
   }
 
   function changeFolder(index, folder) {
     const updated = [...files];
-    updated[index].folder = folder;
+    //copy the file first instead of changing the original
+    updated[index] = { ...updated[index], folder: folder };
     setFiles(updated);
   }
 
