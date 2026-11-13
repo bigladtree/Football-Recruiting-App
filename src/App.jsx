@@ -7,15 +7,17 @@ import Files from "./pages/Files";
 import Todo from "./pages/Todo";
 import Settings from "./pages/Settings";
 
+import "./App.css";
+
 function App() {
   return (
     <BrowserRouter>
 
-      <nav>
-        <Link to="/account">Account</Link> |{" "}
-        <Link to="/files">Files</Link> |{" "}
-        <Link to="/">Home</Link> |{" "}
-        <Link to="/todo">To-Do</Link> |{" "}
+      <nav className="bottom-nav">
+        <Link to="/account">Account</Link>
+        <Link to="/files">Files</Link>
+        <Link to="/">Home</Link>
+        <Link to="/todo">To-Do</Link>
         <Link to="/settings">Settings</Link>
       </nav>
 
