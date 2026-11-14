@@ -35,14 +35,14 @@ export default function Files() {
   }
 
   return (
-    <div>
+    <div className="files-page">
       <h1>Files</h1>
 
       <p>
         Upload: <input type="file" multiple onChange={uploadFiles} />
       </p>
 
-      <p>
+      <p className="new-folder">
         <input
           value={folderName}
           onChange={(e) => setFolderName(e.target.value)}
@@ -57,7 +57,7 @@ export default function Files() {
 
           {files.map((file, index) =>
             file.folder === folder && (
-              <div key={index} style={{ border: "1px solid gray", padding: 8, margin: 5 }}>
+              <div className="file-card" key={index}>
                 <p>Name: {file.name}</p>
                 <p>Size: {file.size}</p>
                 <p>Type: {file.type}</p>

@@ -82,3 +82,49 @@ body {
 .home-page button:hover {
   background-color: #900044;
 }
+/* Files page */
+
+.files-page {
+  padding: 20px;
+}
+
+.files-page h3 {
+  color: #6a0032;
+  border-bottom: 2px solid #ffc82e;
+  padding-bottom: 5px;
+}
+
+.new-folder input {
+  padding: 8px;
+  margin-right: 10px;
+}
+
+.file-card {
+  background-color: white;
+  border: 1px solid #6a0032;
+  border-radius: 5px;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.file-card p {
+  margin: 0 0 5px 0;
+}
+
+.file-card select {
+  padding: 8px;
+  margin-left: 10px;
+}
+
+.files-page button {
+  background-color: #6a0032;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.files-page button:hover {
+  background-color: #900044;
+}
