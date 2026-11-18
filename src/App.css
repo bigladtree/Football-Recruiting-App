@@ -186,3 +186,10 @@ body {
 .primary-button:hover {
   background-color: #900044;
 }
+
+/* Settings page */
+
+.settings-page {
+  padding: 20px;
+  max-width: 400px;
+}

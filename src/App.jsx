@@ -28,7 +28,7 @@ function App() {
         <Route path="/account" element={<Account />} />
         <Route path="/files" element={<Files />} />
         <Route path="/todo" element={<Todo />} />
-        <Route path="/settings" element={<Settings />} />
+        <Route path="/settings" element={<Settings onLogout={() => setLoggedIn(false)} />} />
       </Routes>
 
     </BrowserRouter>
