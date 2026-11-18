@@ -1,25 +1,27 @@
+import { useState } from "react";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
-
+import Navbar from "./componets/Navbar";
 import Home from "./pages/Home";
 import Account from "./pages/Account";
 import Files from "./pages/Files";
 import Todo from "./pages/Todo";
 import Settings from "./pages/Settings";
+import Login from "./pages/Login";
 
 import "./App.css";
 
 function App() {
+  const [loggedIn, setLoggedIn] = useState(false);
+
+  if (!loggedIn) {
+    return <Login onLogin={() => setLoggedIn(true)} />;
+  }
+
   return (
     <BrowserRouter>
 
-      <nav className="bottom-nav">
-        <Link to="/account">Account</Link>
-        <Link to="/files">Files</Link>
-        <Link to="/">Home</Link>
-        <Link to="/todo">To-Do</Link>
-        <Link to="/settings">Settings</Link>
-      </nav>
+      <Navbar />
 
       <Routes>
         <Route path="/" element={<Home />} />

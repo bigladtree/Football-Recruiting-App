@@ -34,8 +34,21 @@ body {
   border-radius: 4px;
 }
 
-.bottom-nav a:hover {
+.bottom-nav a:hover,
+.bottom-nav a.active {
   background-color: #ffffff;
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  font-size: 12px;
+}
+
+.nav-icon {
+  display: flex;
 }
 
 /* Home page */
@@ -126,5 +139,50 @@ body {
 }
 
 .files-page button:hover {
+  background-color: #900044;
+}
+
+/* Login page */
+
+.login-page {
+  padding: 20px;
+  max-width: 400px;
+  margin: 60px auto;
+}
+
+.login-page h1 {
+  color: #6a0032;
+  text-align: center;
+}
+
+.content-card {
+  background-color: white;
+  border: 1px solid #6a0032;
+  border-radius: 5px;
+  padding: 20px;
+}
+
+.content-card h2 {
+  margin-top: 0;
+}
+
+.form-input {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.primary-button {
+  width: 100%;
+  background-color: #6a0032;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.primary-button:hover {
   background-color: #900044;
 }
