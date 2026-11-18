@@ -4,10 +4,24 @@
 
 body {
   margin: 0;
-  font-family: Arial, sans-serif;
+  font-family: "Archivo", "Franklin Gothic Book", sans-serif;
   padding-bottom: 80px;
-  background-color: #f5f5f5;
+  background-color: #f3f6f7;
   color: #000000;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+h1,
+h2 {
+  font-family: "Anton", "Franklin Gothic Demi Cond", sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.5px;
 }
 
 /* Bottom navigation */
@@ -93,7 +107,7 @@ body {
 }
 
 .home-page button:hover {
-  background-color: #900044;
+  background-color: #93283e;
 }
 /* Files page */
 
@@ -139,7 +153,7 @@ body {
 }
 
 .files-page button:hover {
-  background-color: #900044;
+  background-color: #93283e;
 }
 
 /* Login page */
@@ -184,7 +198,7 @@ body {
 }
 
 .primary-button:hover {
-  background-color: #900044;
+  background-color: #93283e;
 }
 
 /* Settings page */
