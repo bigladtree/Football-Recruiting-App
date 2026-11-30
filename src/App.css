@@ -200,10 +200,3 @@ h2 {
 .primary-button:hover {
   background-color: #93283e;
 }
-
-/* Settings page */
-
-.settings-page {
-  padding: 20px;
-  max-width: 400px;
-}
