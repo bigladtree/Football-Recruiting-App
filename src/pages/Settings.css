@@ -1,0 +1,148 @@
+/* Settings page - matches the CMU maroon and gold used in App.css. */
+.settings-page {
+  --settings-card: #ffffff;
+  --settings-text: #202124;
+  --settings-muted: #62666b;
+  --settings-border: #e0e3e5;
+  --settings-hover: #faf5f7;
+  --settings-accent: #6a0032;
+  --settings-off: #777b80;
+  --settings-danger: #ae2537;
+  width: 100%;
+  max-width: 660px;
+  padding: 28px 20px 24px;
+  margin: 0 auto;
+  color: var(--settings-text);
+}
+
+.settings-heading { margin-bottom: 26px; }
+.settings-heading .settings-brand {
+  color: var(--settings-accent);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  margin: 0 0 6px;
+}
+.settings-heading h1 { font-size: 36px; margin: 0 0 5px; }
+.settings-heading > p:last-child {
+  color: var(--settings-muted);
+  font-size: 14px;
+  margin: 0;
+  line-height: 1.5;
+}
+.settings-section { margin-bottom: 22px; }
+.settings-section h2 {
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  color: var(--settings-muted);
+  margin: 0 0 8px 3px;
+}
+.settings-group {
+  background: var(--settings-card);
+  border: 1px solid var(--settings-border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.settings-group > * + * { border-top: 1px solid var(--settings-border); }
+.settings-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  min-height: 57px;
+  padding: 14px 16px;
+  color: var(--settings-text);
+  text-decoration: none;
+  text-align: left;
+  background: transparent;
+  cursor: pointer;
+}
+.settings-row:hover { background: var(--settings-hover); }
+.settings-row:focus-visible, .settings-switch:focus-visible {
+  outline: 2px solid var(--settings-accent);
+  outline-offset: -3px;
+}
+.settings-row-text { display: flex; flex: 1; flex-direction: column; gap: 4px; min-width: 0; }
+.settings-row-text strong { font-size: 14px; font-weight: 600; }
+.settings-row-text small { font-size: 12px; color: var(--settings-muted); line-height: 1.4; }
+.settings-icon { color: var(--settings-accent); flex-shrink: 0; }
+.settings-chevron { color: var(--settings-muted); flex-shrink: 0; }
+.settings-note { color: var(--settings-muted); font-size: 12px; line-height: 1.5; margin: 8px 3px 0; }
+
+/* Native checkbox styled as a switch, so it also works with a keyboard. */
+.settings-switch {
+  appearance: none;
+  position: relative;
+  width: 46px;
+  height: 26px;
+  flex-shrink: 0;
+  margin: 0;
+  background: var(--settings-off);
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background 160ms ease;
+}
+.settings-switch::after {
+  content: "";
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  left: 3px;
+  top: 3px;
+  border-radius: 50%;
+  background: #ffffff;
+  transition: transform 160ms ease;
+}
+.settings-switch:checked { background: #6a0032; }
+.settings-switch:checked::after { transform: translateX(20px); }
+.settings-details summary { list-style: none; }
+.settings-details summary::-webkit-details-marker { display: none; }
+.settings-details[open] .settings-chevron { transform: rotate(90deg); }
+.settings-details-content { color: var(--settings-muted); font-size: 13px; line-height: 1.6; padding: 0 16px 15px 52px; }
+.settings-action { font: inherit; border: 0; }
+.settings-group > .settings-action + .settings-action,
+.settings-group > * + .settings-action { border-top: 1px solid var(--settings-border); }
+.settings-logout { color: var(--settings-danger); }
+
+/* App-wide dark mode. App.jsx applies this attribute to the document. */
+:root[data-theme="dark"] { color-scheme: dark; }
+:root[data-theme="dark"] body { background: #141418; color: #f4f4f5; }
+:root[data-theme="dark"] .settings-page {
+  --settings-card: #202026;
+  --settings-text: #f4f4f5;
+  --settings-muted: #b9b9c3;
+  --settings-border: #38383f;
+  --settings-hover: #2b2931;
+  --settings-accent: #ffc82e;
+  --settings-off: #696973;
+  --settings-danger: #ff909b;
+}
+:root[data-theme="dark"] .settings-switch:checked { background: #ffc82e; }
+:root[data-theme="dark"] .settings-switch:checked::after { background: #242428; }
+:root[data-theme="dark"] :is(.post, .file-card, .content-card) {
+  background: #202026;
+  color: #f4f4f5;
+  border-color: #80516b;
+}
+:root[data-theme="dark"] :is(input, select, textarea):not(.settings-switch) {
+  background: #26262e;
+  color: #f4f4f5;
+  border: 1px solid #66666d;
+}
+:root[data-theme="dark"] :is(.files-page h3, .login-page h1) { color: #ffc82e; }
+:root[data-theme="dark"] :is(.home-page button, .files-page button, .primary-button) {
+  background: #6a0032;
+  border: 1px solid #b47090;
+}
+:root[data-theme="dark"] .bottom-nav a.active { background: #ffffff; color: #6a0032; }
+.bottom-nav { z-index: 10; }
+@media (max-width: 420px) {
+  .settings-page { padding: 22px 14px 20px; }
+  .settings-row { padding: 13px 12px; gap: 11px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .settings-switch, .settings-switch::after { transition: none; }
+}
