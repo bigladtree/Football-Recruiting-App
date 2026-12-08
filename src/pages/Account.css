@@ -1,0 +1,122 @@
+/* Account page */
+
+.account-page {
+  padding: 2rem 0;
+}
+
+.account-page .account-content {
+  width: 60%;
+  margin: 0 auto;
+}
+
+/* Account header */
+
+.account-page .header {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  background: #6a0032;
+  color: #ffffff;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.account-page .header-text {
+  flex: 1;
+}
+
+.account-page .header-label {
+  color: #ffc82e;
+}
+
+/* Account photo */
+
+.account-page .photo-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.account-page .photo {
+  width: 7rem;
+  height: 7rem;
+  border-radius: 50%;
+  border: 0.25rem solid #ffc82e;
+  object-fit: cover;
+  text-align: center;
+  line-height: 7rem;
+  font-size: 2.5rem;
+}
+
+.account-page .photo-link {
+  color: #ffc82e;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* Account info */
+
+.account-page .info-box {
+  background: #ffffff;
+  border: 0.15rem solid #6a0032;
+  border-radius: 1rem;
+  padding: 1.5rem;
+}
+
+.account-page .info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+}
+
+.account-page .field {
+  display: flex;
+  flex-direction: column;
+}
+
+.account-page .full-width {
+  grid-column: 1 / 3;
+}
+
+.account-page .field input,
+.account-page .field select {
+  border: 0.1rem solid #6a0032;
+  border-radius: 0.5rem;
+  padding: 0.7rem;
+}
+
+/* Account buttons */
+
+.account-page .buttons {
+  text-align: right;
+  margin-top: 1.5rem;
+}
+
+.account-page .button {
+  font-weight: bold;
+  padding: 0.7rem 1.2rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+.account-page .button-maroon {
+  background: #6a0032;
+  color: #ffffff;
+  border: none;
+}
+
+.account-page .button-gold {
+  background: #ffc82e;
+  color: #000000;
+  border: none;
+}
+
+/* Account page in dark mode */
+
+:root[data-theme="dark"] .account-page .info-box {
+  background: #202026;
+  color: #f4f4f5;
+  border-color: #80516b;
+}
