@@ -120,3 +120,21 @@
   color: #f4f4f5;
   border-color: #80516b;
 }
+
+/* Account page on phones */
+
+@media (max-width: 45rem) {
+  .account-page .account-content {
+    width: 92%;
+  }
+  .account-page .header {
+    flex-direction: column;
+    text-align: center;
+  }
+  .account-page .info-grid {
+    grid-template-columns: 1fr;
+  }
+  .account-page .full-width {
+    grid-column: auto;
+  }
+}
