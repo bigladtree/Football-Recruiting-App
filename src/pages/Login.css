@@ -1,0 +1,21 @@
+.content-card h2 {
+    text-align: center;
+}
+.login-page {
+    background-image: url("/login-page-bg.jpg");
+    background-size: cover;
+    background-position: center;
+}
+.signup-button {
+    display: block;
+    margin: 15px auto 0;
+    background: none;
+    border: none;
+    color: #581621;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.signup-button:hover {
+    text-decoration: underline;
+}
